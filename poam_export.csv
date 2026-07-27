@@ -1,0 +1,3 @@
+vuln_id,title,severity,status,action_taken,nist_control
+V-204310,"Unnecessary network protocols (e.g., Telnet) must be disabled on ICS human-machine interfaces (HMI).",high,NotAFinding,Simulated Safe Remediation Executed,AC-2 / CM-6
+V-204311,Removable media storage must be restricted in OT operational zones.,medium,NotAFinding,Simulated Safe Remediation Executed,AC-2 / CM-6

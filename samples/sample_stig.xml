@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Benchmark xmlns="http://checklists.nist.gov/xccdf/1.2" id="ICS_Windows_STIG">
+  <Group id="V-204310">
+    <title>Unnecessary network protocols (e.g., Telnet) must be disabled on ICS human-machine interfaces (HMI).</title>
+    <Rule id="SV-204310r1_rule" severity="high" />
+  </Group>
+  <Group id="V-204311">
+    <title>Removable media storage must be restricted in OT operational zones.</title>
+    <Rule id="SV-204311r1_rule" severity="medium" />
+  </Group>
+</Benchmark>
